@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f3f4f6;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:739px;
+}
+.container{
+  width:900px;
+  max-width:95%;
+  background:#fff;
+  display:flex;
+  border-radius:6px;
+  overflow:hidden;
+  box-shadow:0 8px 24px rgba(0,0,0,0.15);
+}
+.left{
+  flex:1;
+  background:#053642;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.left img{
+  max-width:85%;
+  height:auto;
+  display:block;
+}
+.right{
+  width:420px;
+  padding:40px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.form{
+  width:100%;
+}
+h1{margin:0 0 20px;font-size:20px;text-align:center}
+input[type="text"],input[type="password"]{
+  width:100%;
+  padding:10px 12px;
+  margin-bottom:14px;
+  border:1px solid #ddd;
+  border-radius:4px;
+  font-size:14px;
+}
+.options{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+  font-size:14px;
+  color:#444;
+}
+button{
+  width:100%;
+  padding:10px 12px;
+  border-radius:6px;
+  background:#09a6ff;
+  border:none;
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+}
